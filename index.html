@@ -9,10 +9,46 @@
         // comment like this    
         /* multi line
         comment */
-        let petName="yeller";
-        petName = 9001;
+        let pet = {
+            name: "yeller",
+            type: "dog",
+            age: 3,
+            available: true,
+        };
        console.log("Pet Name: " + petName);
        console.log(2 + "2");
+
+       console.log(`Pet name: ${petName}`);
+
+       let pets = ["yeller", "fido", "spot"];
+
+        for (let i = 0; i < pets.length; i++) {
+            console.log("pet: " + pets[i]);
+        }
+
+        for (let pet of pets){
+            console.log(`pet: ${pet}`);
+        }
+
+       let feePerPet = 50;
+         let numberOfPets = 3;
+            let totalFee = feePerPet * numberOfPets;
+            console.log(`Total fee for ${numberOfPets} pets is $${totalFee}`);
+
+        function calculateFee(pets, feePerPet){
+            return pets.length * feePerPet;
+        }
+
+        console.log(calculateFee(pets, feePerPet));
+
+        try {
+            // code that may throw an error
+        } catch(error){
+            console.log(error);
+        }
+        finally{
+            //always to be executed
+        }
     </script>
 <body>
 
