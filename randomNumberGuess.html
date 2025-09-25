@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Guess</title>
+    <script>
+        // worked on my own
+        let ranNum = Math.random();
+        let numGuess = 0;
+        let question = "Guess the Number!"
+
+        let answer = prompt(question);
+        if(answer == true){
+            numGuess++;
+            if(answer == ranNum){
+                console.log("You got it!");
+                numGuess = 0;
+            } else {
+                console.log("Not it!");   
+            }
+            answer = prompt(question);
+        }
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
